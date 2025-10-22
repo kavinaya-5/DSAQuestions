@@ -1,0 +1,69 @@
+Data Structures and Algorithms
+Arrays(1D and 2D)
+Strings
+Stack
+Queue
+-->Priority Queue
+Linked List
+-->Singly LinkedList
+-->Doubly LinkedList
+-->Circular LinkedList
+Hashing Technique
+-->Hash Function
+   a. Few Methods
+	-->Division method
+	-->Multiplication method
+	-->Mid-Square method
+	-->Folding method
+	-->Universal Hashing
+-->Collision Resolution Techniques
+   -->Open Hashing(Separate Chaining)
+   -->Closed Hashing(Open Addressing)
+      a. Linear Probing
+      b. Quadratic Probing
+      c. Double Hashing
+Sorting Algorithms
+-->Bubble Sort Algorithm
+-->Insertion Sort Algorithm
+-->Selection Sort Algorithm
+-->Shell Sort
+-->Heap Sort Algorithm
+Searching Algorithms
+-->Linear Search Algorithm
+-->Binary Search Algorithm
+Divide and Conquer Algorithm
+-->Merge Sort Algorithm
+-->Quick Sort Algorithm
+Graph
+-->Breadth-First Search Algorithm
+-->Depth-First Search Algorithm
+-->Dijkstra's Algorithm (Shortest Path)
+-->Bellman-Ford Algorithm
+-->Floyd-Warshall Algorithm
+-->Topological Sort
+-->Kruskal’s and Prim’s Algorithms (Minimum Spanning Tree)
+Tree
+-->Pre-Order Traversal
+-->In-Order Traversal
+-->Post-Order Traversal
+Greedy Algorithm
+Backtracking Algorithm
+Dynamic Programming Algorithm
+Brute-Force Algorithm
+
+Techniques
+1. Recursion
+2. Sliding Window Technique
+3. Modified Binary Search
+4. Top k elements
+5. Binary Tree Traversal-DFS,BFS & Backtracking
+6. Frequency Counting Technique
+7. Two Pointer Technique
+8. Prefix Sum Technique
+9. Subset Pattern-Permutations and Combinations
+10. Monotonic Stack
+11. Matrix Traversal
+12. Overlapping Intervals
+13. Bit Manipulations
+14. Hash Table/Hash Map
+
